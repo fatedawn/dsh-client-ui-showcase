@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-本插件内联了以下第三方库，各自遵循其原始许可证：
-
-- Mermaid — MIT License — https://github.com/mermaid-js/mermaid
-- KaTeX — MIT License — https://github.com/KaTeX/KaTeX
-
-Mermaid 与 KaTeX 的完整许可证文本见各自仓库。
